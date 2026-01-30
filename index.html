@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-wallet"></i> Expense Tracker</h1>
+            <div class="balance-box">
+                <h3>Your Balance</h3>
+                <p id="balance">$0.00</p>
+            </div>
+        </header>
+
+        <div class="summary">
+            <div class="income">
+                <h4>Income</h4>
+                <p id="income">$0.00</p>
+            </div>
+            <div class="expense">
+                <h4>Expense</h4>
+                <p id="expense">$0.00</p>
+            </div>
+        </div>
+
+        <div class="transaction-form">
+            <h3>Add Transaction</h3>
+            <form id="form">
+                <div class="form-control">
+                    <label for="text">Description</label>
+                    <input type="text" id="text" placeholder="Enter description..." required>
+                </div>
+                <div class="form-control">
+                    <label for="amount">Amount</label>
+                    <input type="number" id="amount" placeholder="Enter amount..." required>
+                </div>
+                <div class="form-control">
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="food">Food</option>
+                        <option value="transport">Transport</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="bills">Bills</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn"><i class="fas fa-plus"></i> Add Transaction</button>
+            </form>
+        </div>
+
+        <div class="transactions">
+            <h3>History</h3>
+            <ul id="transaction-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
